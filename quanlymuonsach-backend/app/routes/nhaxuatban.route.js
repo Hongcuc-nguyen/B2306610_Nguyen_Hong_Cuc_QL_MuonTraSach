@@ -8,7 +8,7 @@ router.route("/")
 
 router.route("/:id")
     .get(nxb.findOne)
-    .put(nxb.update) // Lệnh sửa nằm ở đây là chuẩn nhất
+    .put(nxb.update) 
     .delete(nxb.delete);
 
 module.exports = router;

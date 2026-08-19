@@ -1,8 +1,0 @@
-# Bỏ qua node_modules của cả 2 bên
-frontend/node_modules
-backend/node_modules
-
-# Bỏ qua mấy file linh tinh khác
-.DS_Store
-dist
-.env
