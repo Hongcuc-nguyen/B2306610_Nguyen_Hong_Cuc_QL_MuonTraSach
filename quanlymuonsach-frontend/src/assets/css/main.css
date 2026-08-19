@@ -1,0 +1,18 @@
+/* src/assets/css/main.css */
+:root {
+    --bg-color: #f8f7f2; /* Màu nền kem giống Figma */
+    --primary-dark: #1a1a1a; /* Màu đen của nút */
+    --text-muted: #666;
+}
+
+body {
+    background-color: var(--bg-color) !important;
+    font-family: 'Inter', sans-serif; /* Hoặc font bà thích */
+    color: var(--primary-dark);
+}
+
+.btn-dark {
+    background-color: var(--primary-dark) !important;
+    border-radius: 8px;
+    padding: 10px 25px;
+}
